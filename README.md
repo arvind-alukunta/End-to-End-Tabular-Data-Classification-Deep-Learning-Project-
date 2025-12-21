@@ -15,4 +15,8 @@
 # ML,DL
 - PyTorch
 - Sklearn
+
+# Tools. Technologies
+- Jupyter Notebook
+  
   
